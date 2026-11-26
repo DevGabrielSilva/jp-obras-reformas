@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Obras Realizadas e Portfólio — JP Obras e Reformas</title>
+  <meta name="description" content="Projetos acompanhados pela JP Obras e Reformas na Zona Sul de São Paulo e região, com foco em prazo, qualidade e transparência.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="JP Obras e Reformas — Início">
+        <svg width="44" height="50" viewBox="0 0 44 50" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="JP Obras e Reformas">
+          <path d="M22 2 42 16H2L22 2Z" fill="#FFBD0A"/>
+          <path d="M6 16h32v20a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V16Z" fill="#FF5A00"/>
+          <text x="22" y="32" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="800" fill="#fff">JP</text>
+          <text x="22" y="46" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="6.4" font-weight="700" letter-spacing=".6" fill="#0b0b0b">OBRAS E REFORMAS</text>
+        </svg>
+      </a>
+      <nav class="main-nav" id="main-nav">
+        <a href="index.html">Início</a>
+        <a href="vagas.html">Vagas</a>
+        <a href="orcamento.html">Orçamento</a>
+        <a href="obras.html" class="active">Obras</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-outline" href="login.html#entrar">Entrar</a>
+        <a class="btn btn-primary" href="login.html#cadastro">Cadastrar</a>
+      </div>
+      <button class="nav-toggle" aria-label="Abrir menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="badge">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.5-3.5a2 2 0 0 0-3 0L6 20"/></svg>
+          Portfólio oficial
+        </span>
+        <div class="page-hero-row">
+          <div>
+            <h1>Obras realizadas e portfólio</h1>
+            <p class="lead">Projetos acompanhados pela JP Obras e Reformas na Zona Sul de São Paulo e região, com foco em prazo, qualidade e transparência.</p>
+          </div>
+          <div class="page-hero-actions">
+            <div class="tabs" data-tabs-pills>
+              <button type="button" class="active" data-filter="">Todas</button>
+              <button type="button" data-filter="alvenaria">Alvenaria</button>
+              <button type="button" data-filter="acabamento">Acabamento</button>
+              <button type="button" data-filter="reforma-geral">Reforma Geral</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="works-grid" id="works-grid" style="grid-template-columns:repeat(3,1fr)">
+          <article class="card work-card" data-categoria="alvenaria">
+            <!-- FOTO: área gourmet e garagem em Interlagos (trocar pelo arquivo real — ver README) -->
+            <div class="photo-ph">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.5-3.5a2 2 0 0 0-3 0L6 20"/></svg>
+              Foto da obra
+            </div>
+            <div class="work-body">
+              <div class="work-meta">
+                <span>Interlagos • SP</span>
+                <span class="badge badge-green">Concluída</span>
+              </div>
+              <h3>Ampliação de Garagem e Área Gourmet</h3>
+              <p>Execução de alvenaria, concretagem de laje, cobertura e acabamento cerâmico completo.</p>
+              <div class="work-dates">
+                <span>Início:<strong>10/08/2026</strong></span>
+                <span>Entrega:<strong>28/09/2026</strong></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card work-card" data-categoria="reforma-geral">
+            <!-- FOTO: reforma interna em Santo Amaro (trocar pelo arquivo real — ver README) -->
+            <div class="photo-ph">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.5-3.5a2 2 0 0 0-3 0L6 20"/></svg>
+              Foto da obra
+            </div>
+            <div class="work-body">
+              <div class="work-meta">
+                <span>Santo Amaro • SP</span>
+                <span class="badge badge-green">Concluída</span>
+              </div>
+              <h3>Reforma Interna, Elétrica e Pintura</h3>
+              <p>Atualização de pontos elétricos, iluminação embutida, nivelamento e pintura residencial.</p>
+              <div class="work-dates">
+                <span>Início:<strong>02/09/2026</strong></span>
+                <span>Entrega:<strong>18/10/2026</strong></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card work-card" data-categoria="acabamento">
+            <!-- FOTO: reforma estrutural no Campo Belo (trocar pelo arquivo real — ver README) -->
+            <div class="photo-ph">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.5-3.5a2 2 0 0 0-3 0L6 20"/></svg>
+              Foto da obra
+            </div>
+            <div class="work-body">
+              <div class="work-meta">
+                <span>Campo Belo • SP</span>
+                <span class="badge badge-green">Concluída</span>
+              </div>
+              <h3>Reforma Estrutural e Hidráulica</h3>
+              <p>Readequação de ambientes internos, troca de esgoto, drenagem externa e reparos hidráulicos.</p>
+              <div class="work-dates">
+                <span>Início:<strong>15/07/2026</strong></span>
+                <span>Entrega:<strong>05/09/2026</strong></span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="story-grid">
+          <div>
+            <p class="section-kicker">Serviços executados</p>
+            <h2>Especialidades entregues em obras residenciais e comerciais</h2>
+            <p style="color:var(--muted);margin:16px 0 24px;font-size:14px">Cada projeto do portfólio reúne serviços executados diretamente pela JP Obras e Reformas por diária, empreitada ou subempreitada, do preparo do terreno ao acabamento final.</p>
+            <div style="display:flex;gap:12px;flex-wrap:wrap">
+              <a class="btn btn-primary" href="orcamento.html">Solicitar orçamento</a>
+              <a class="btn btn-outline" href="vagas.html">Ver vagas de trabalho</a>
+            </div>
+          </div>
+          <div class="mv-grid">
+            <div class="card mv-card">
+              <svg class="spec-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-4h6v4"/></svg>
+              <h3 style="margin-top:12px">Construção e Alvenaria</h3>
+              <p>Fundações, levantamento de paredes, concretagem de lajes, ampliações e reformas estruturais.</p>
+            </div>
+            <div class="card mv-card">
+              <svg class="spec-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7s6.5 7 6.5 11.3a6.5 6.5 0 0 1-13 0C5.5 9.7 12 2.7 12 2.7Z"/></svg>
+              <h3 style="margin-top:12px">Hidráulica e Drenagem</h3>
+              <p>Passagem de tubulações, pontos de água e esgoto, drenagem externa e reparos hidráulicos.</p>
+            </div>
+            <div class="card mv-card">
+              <svg class="spec-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              <h3 style="margin-top:12px">Instalações Elétricas</h3>
+              <p>Atualização de quadros de energia, circuitos, iluminação embutida e pontos residenciais.</p>
+            </div>
+            <div class="card mv-card">
+              <svg class="spec-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18.37 2.63 14 7l-1.59-1.59a2 2 0 0 0-2.82 0L8 7l9 9 1.59-1.59a2 2 0 0 0 0-2.82L17 10l4.37-4.37a2.12 2.12 0 1 0-3-3Z"/><path d="M9 8c-2 3-4 3.5-7 4l8 10c.5-3 1-5 4-7"/></svg>
+              <h3 style="margin-top:12px">Pintura e Acabamento</h3>
+              <p>Nivelamento, massa corrida, pintura interna e externa, assentamento de pisos e revestimentos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <svg width="44" height="50" viewBox="0 0 44 50" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="JP Obras e Reformas">
+            <path d="M22 2 42 16H2L22 2Z" fill="#FFBD0A"/>
+            <path d="M6 16h32v20a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V16Z" fill="#FF5A00"/>
+            <text x="22" y="32" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="800" fill="#fff">JP</text>
+            <text x="22" y="46" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="6.4" font-weight="700" letter-spacing=".6" fill="#ffffff">OBRAS E REFORMAS</text>
+          </svg>
+          <p>Plataforma que conecta profissionais da construção civil e contratantes para obras, manutenções e reformas com transparência.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="vagas.html">Vagas disponíveis</a></li>
+            <li><a href="orcamento.html">Solicitar orçamento</a></li>
+            <li><a href="obras.html">Portfólio de obras</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="login.html">Entrar / Cadastrar</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Canais de atendimento</h4>
+          <ul>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35Z"/></svg>WhatsApp comercial e suporte</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5" fill="currentColor"/></svg>Instagram @jpobras.reformas</li>
+            <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Zona Sul — São Paulo, SP</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 JP Obras e Reformas. Construindo seus planos.</span>
+        <span>Projeto Integrador — Equipe Beta</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
